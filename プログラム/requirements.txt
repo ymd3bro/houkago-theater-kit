@@ -1,0 +1,6 @@
+# このキットが使う Python の部品（Python 3.12 で確かめた版）。「はじめに.bat」が、このフォルダーの env に入れる。
+# ffmpeg は imageio-ffmpeg の中に入っているので、別に入れなくてよい。
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+imageio-ffmpeg==0.8.2
